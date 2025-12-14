@@ -1,0 +1,380 @@
+{
+    "common": {
+        "siteName": "Men Africa Company",
+        "siteDescription": "Your trusted partner in Finance, Industry and Trade in Côte d'Ivoire",
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "retry": "Retry",
+        "close": "Close",
+        "submit": "Submit",
+        "save": "Save",
+        "cancel": "Cancel",
+        "confirm": "Confirm",
+        "delete": "Delete",
+        "edit": "Edit",
+        "view": "View",
+        "search": "Search",
+        "noResults": "No results",
+        "seeMore": "See more",
+        "seeAll": "See all",
+        "backToHome": "Back to home",
+        "contactUs": "Contact us",
+        "getQuote": "Get a quote",
+        "learnMore": "Learn more",
+        "downloadPdf": "Download PDF"
+    },
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "services": "Services",
+        "finance": "Finance & Investment",
+        "industrie": "Industry & Concrete",
+        "commerce": "Trade & Supply",
+        "projects": "Projects",
+        "blog": "Blog & Resources",
+        "contact": "Contact",
+        "clientArea": "Client Area",
+        "login": "Login",
+        "register": "Register",
+        "logout": "Logout"
+    },
+    "home": {
+        "hero": {
+            "title": "Building Africa's Future Together",
+            "subtitle": "Men Africa Company is your strategic partner in Finance, Industry and Trade. We support businesses and individuals towards excellence.",
+            "cta": "Discover our services",
+            "ctaSecondary": "Get a quote"
+        },
+        "poles": {
+            "title": "Our 3 Centers of Excellence",
+            "subtitle": "Integrated solutions to meet all your needs",
+            "finance": {
+                "title": "Finance & Investment",
+                "description": "Project financing, investment solutions and personalized financial support."
+            },
+            "industrie": {
+                "title": "Industry & Concrete",
+                "description": "Quality concrete production, construction materials and innovative BTP solutions."
+            },
+            "commerce": {
+                "title": "Trade & Supply",
+                "description": "Import-export, wholesale supply and optimized logistics solutions."
+            }
+        },
+        "stats": {
+            "title": "Men Africa in Numbers",
+            "yearsExperience": "Years of experience",
+            "projectsCompleted": "Projects completed",
+            "satisfiedClients": "Satisfied clients",
+            "countries": "Countries of operation"
+        },
+        "testimonials": {
+            "title": "What our clients say",
+            "subtitle": "Client satisfaction is our priority"
+        },
+        "cta": {
+            "title": "Ready to start your project?",
+            "subtitle": "Contact us today to discuss your needs.",
+            "buttonPrimary": "Get a free quote",
+            "buttonSecondary": "Book an appointment"
+        }
+    },
+    "about": {
+        "title": "About Men Africa Company",
+        "mission": {
+            "title": "Our Mission",
+            "content": "To support African businesses and individuals in their development by offering quality services in finance, industry and trade."
+        },
+        "vision": {
+            "title": "Our Vision",
+            "content": "To become the reference partner in West Africa for integrated solutions in finance, industry and trade."
+        },
+        "values": {
+            "title": "Our Values",
+            "excellence": "Excellence",
+            "integrity": "Integrity",
+            "innovation": "Innovation",
+            "partnership": "Partnership"
+        },
+        "team": {
+            "title": "Our Team",
+            "subtitle": "Experts dedicated to your success"
+        }
+    },
+    "services": {
+        "title": "Our Services",
+        "subtitle": "Tailored solutions for your needs",
+        "finance": {
+            "title": "Finance & Investment",
+            "subtitle": "Adapted financial solutions",
+            "services": {
+                "projectFinancing": "Project financing",
+                "investment": "Investment solutions",
+                "consulting": "Financial consulting",
+                "credit": "Professional credit"
+            }
+        },
+        "industrie": {
+            "title": "Industry & Concrete",
+            "subtitle": "Superior quality materials",
+            "services": {
+                "concrete": "Ready-mix concrete",
+                "aggregates": "Aggregates and gravels",
+                "construction": "Construction solutions",
+                "delivery": "On-site delivery"
+            }
+        },
+        "commerce": {
+            "title": "Trade & Supply",
+            "subtitle": "Logistics and supply",
+            "services": {
+                "import": "Import-export",
+                "wholesale": "Wholesale",
+                "logistics": "Logistics solutions",
+                "supply": "Regular supply"
+            }
+        },
+        "cta": {
+            "title": "Need a personalized service?",
+            "button": "Contact us"
+        }
+    },
+    "contact": {
+        "title": "Contact Us",
+        "subtitle": "We are here to answer all your questions",
+        "form": {
+            "firstName": "First Name",
+            "lastName": "Last Name",
+            "email": "Email",
+            "phone": "Phone",
+            "company": "Company (optional)",
+            "subject": "Subject",
+            "message": "Message",
+            "serviceInterest": "Service you're interested in",
+            "preferredContact": "Preferred contact method",
+            "consent": "I agree that my data will be processed in accordance with the privacy policy",
+            "submit": "Send message",
+            "success": "Your message has been sent successfully. We will respond as soon as possible.",
+            "error": "An error occurred. Please try again."
+        },
+        "info": {
+            "address": "Abidjan, Côte d'Ivoire",
+            "phone": "+225 XX XX XX XX XX",
+            "email": "contact@menafrica.com",
+            "hours": "Mon - Fri: 8:00 AM - 6:00 PM"
+        },
+        "appointment": {
+            "title": "Book an appointment",
+            "subtitle": "Reserve a slot to discuss your project"
+        }
+    },
+    "quote": {
+        "title": "Request a Quote",
+        "subtitle": "Receive a personalized estimate for your project",
+        "form": {
+            "serviceType": "Service type",
+            "description": "Project description",
+            "budget": "Estimated budget",
+            "deadline": "Desired deadline",
+            "submit": "Request my quote",
+            "success": "Your quote request has been sent. We will contact you within 48 hours."
+        }
+    },
+    "simulator": {
+        "title": "Financing Simulator",
+        "subtitle": "Calculate your monthly payments in a few clicks",
+        "amount": "Financing amount",
+        "duration": "Duration (months)",
+        "rate": "Interest rate (%)",
+        "calculate": "Calculate",
+        "results": {
+            "monthlyPayment": "Monthly payment",
+            "totalPayment": "Total to repay",
+            "totalInterest": "Total interest"
+        },
+        "exportPdf": "Export to PDF",
+        "requestFinancing": "Request this financing"
+    },
+    "configurator": {
+        "title": "Concrete Configurator",
+        "subtitle": "Build your concrete quote online",
+        "products": "Our Products",
+        "quantity": "Quantity",
+        "addToCart": "Add",
+        "cart": {
+            "title": "Your Cart",
+            "empty": "Your cart is empty",
+            "subtotal": "Subtotal",
+            "delivery": "Delivery",
+            "total": "Total",
+            "requestQuote": "Request a quote"
+        }
+    },
+    "blog": {
+        "title": "Blog & Resources",
+        "subtitle": "News, tips and guides for your success",
+        "categories": {
+            "all": "All",
+            "finance": "Finance",
+            "industrie": "Industry",
+            "commerce": "Trade",
+            "actualites": "News",
+            "conseils": "Tips"
+        },
+        "readMore": "Read more",
+        "publishedOn": "Published on",
+        "by": "By",
+        "relatedPosts": "Related articles",
+        "newsletter": {
+            "title": "Stay informed",
+            "subtitle": "Subscribe to our newsletter",
+            "email": "Your email",
+            "subscribe": "Subscribe",
+            "success": "Thank you for subscribing!"
+        }
+    },
+    "dashboard": {
+        "welcome": "Welcome",
+        "overview": "Overview",
+        "myQuotes": "My Quotes",
+        "myOrders": "My Orders",
+        "documents": "My Documents",
+        "messages": "Messages",
+        "settings": "Settings",
+        "profile": "My Profile"
+    },
+    "auth": {
+        "login": {
+            "title": "Login",
+            "email": "Email",
+            "password": "Password",
+            "remember": "Remember me",
+            "forgot": "Forgot password?",
+            "submit": "Sign in",
+            "noAccount": "Don't have an account?",
+            "register": "Create an account"
+        },
+        "register": {
+            "title": "Create an account",
+            "firstName": "First Name",
+            "lastName": "Last Name",
+            "email": "Email",
+            "phone": "Phone",
+            "password": "Password",
+            "confirmPassword": "Confirm password",
+            "company": "Company (optional)",
+            "terms": "I accept the terms of use",
+            "submit": "Create my account",
+            "hasAccount": "Already have an account?",
+            "login": "Sign in"
+        },
+        "forgotPassword": {
+            "title": "Forgot password",
+            "email": "Email",
+            "submit": "Reset",
+            "backToLogin": "Back to login"
+        }
+    },
+    "footer": {
+        "description": "Men Africa Company - Your trusted partner in Finance, Industry and Trade in Côte d'Ivoire and West Africa.",
+        "quickLinks": "Quick Links",
+        "services": "Our Services",
+        "contact": "Contact",
+        "legal": {
+            "title": "Legal",
+            "privacy": "Privacy Policy",
+            "terms": "Terms of Use",
+            "cookies": "Cookies"
+        },
+        "social": {
+            "title": "Follow us",
+            "facebook": "Facebook",
+            "linkedin": "LinkedIn",
+            "twitter": "Twitter",
+            "instagram": "Instagram"
+        },
+        "copyright": "© {year} Men Africa Company. All rights reserved."
+    },
+    "errors": {
+        "notFound": {
+            "title": "Page not found",
+            "message": "The page you are looking for does not exist or has been moved.",
+            "backHome": "Back to home"
+        },
+        "serverError": {
+            "title": "Server error",
+            "message": "An unexpected error occurred. Please try again later."
+        },
+        "unauthorized": {
+            "title": "Access denied",
+            "message": "You are not authorized to access this page."
+        }
+    },
+    "rgpd": {
+        "cookie": {
+            "title": "We use cookies",
+            "message": "This site uses cookies to improve your experience. By continuing to browse, you accept our use of cookies.",
+            "accept": "Accept",
+            "decline": "Decline",
+            "settings": "Settings",
+            "essential": "Essential cookies",
+            "analytics": "Analytics cookies",
+            "marketing": "Marketing cookies"
+        },
+        "dataExport": {
+            "title": "Export my data",
+            "description": "You can request the export of all your personal data.",
+            "request": "Request export"
+        },
+        "deleteAccount": {
+            "title": "Delete my account",
+            "description": "This action is irreversible. All your data will be deleted.",
+            "confirm": "Confirm deletion"
+        }
+    },
+    "dashboard": {
+        "nav": {
+            "overview": "Overview",
+            "orders": "My Orders",
+            "documents": "My Documents",
+            "profile": "My Profile",
+            "logout": "Logout"
+        },
+        "overview": {
+            "title": "Overview",
+            "stats": {
+                "ongoing": "Ongoing Orders",
+                "completed": "Completed Orders",
+                "spent": "Total Spent",
+                "documents": "Documents",
+                "thisMonth": "this month"
+            },
+            "recentActivity": "Recent Activity",
+            "viewAll": "View All",
+            "quickActions": "Quick Actions"
+        },
+        "documents": {
+            "title": "My Documents",
+            "downloadAll": "Download All",
+            "name": "Name",
+            "type": "Type",
+            "date": "Date",
+            "actions": "Actions",
+            "download": "Download"
+        },
+        "orders": {
+            "title": "Order History",
+            "date": "Date",
+            "product": "Product",
+            "quantity": "Quantity",
+            "total": "Total",
+            "status": "Status"
+        },
+        "actions": {
+            "newQuote": "Request Quote",
+            "configureConcrete": "Configure Concrete",
+            "simulateFinancing": "Simulate Financing",
+            "contactSupport": "Contact Support"
+        }
+    }
+}

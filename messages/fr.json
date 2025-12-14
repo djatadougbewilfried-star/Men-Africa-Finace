@@ -1,0 +1,380 @@
+{
+  "common": {
+    "siteName": "Men Africa Company",
+    "siteDescription": "Votre partenaire de confiance en Finance, Industrie et Commerce en Côte d'Ivoire",
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "retry": "Réessayer",
+    "close": "Fermer",
+    "submit": "Soumettre",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "view": "Voir",
+    "search": "Rechercher",
+    "noResults": "Aucun résultat",
+    "seeMore": "Voir plus",
+    "seeAll": "Voir tout",
+    "backToHome": "Retour à l'accueil",
+    "contactUs": "Nous contacter",
+    "getQuote": "Demander un devis",
+    "learnMore": "En savoir plus",
+    "downloadPdf": "Télécharger PDF"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "services": "Services",
+    "finance": "Finance & Investissement",
+    "industrie": "Industrie & Béton",
+    "commerce": "Commerce & Approvisionnement",
+    "projects": "Réalisations",
+    "blog": "Blog & Ressources",
+    "contact": "Contact",
+    "clientArea": "Espace Client",
+    "login": "Connexion",
+    "register": "Inscription",
+    "logout": "Déconnexion"
+  },
+  "home": {
+    "hero": {
+      "title": "Construisons Ensemble l'Avenir de l'Afrique",
+      "subtitle": "Men Africa Company est votre partenaire stratégique en Finance, Industrie et Commerce. Nous accompagnons les entreprises et les particuliers vers l'excellence.",
+      "cta": "Découvrir nos services",
+      "ctaSecondary": "Demander un devis"
+    },
+    "poles": {
+      "title": "Nos 3 Pôles d'Excellence",
+      "subtitle": "Des solutions intégrées pour répondre à tous vos besoins",
+      "finance": {
+        "title": "Finance & Investissement",
+        "description": "Financement de projets, solutions d'investissement et accompagnement financier personnalisé."
+      },
+      "industrie": {
+        "title": "Industrie & Béton",
+        "description": "Production de béton de qualité, matériaux de construction et solutions BTP innovantes."
+      },
+      "commerce": {
+        "title": "Commerce & Approvisionnement",
+        "description": "Import-export, approvisionnement en gros et solutions logistiques optimisées."
+      }
+    },
+    "stats": {
+      "title": "Men Africa en Chiffres",
+      "yearsExperience": "Années d'expérience",
+      "projectsCompleted": "Projets réalisés",
+      "satisfiedClients": "Clients satisfaits",
+      "countries": "Pays d'intervention"
+    },
+    "testimonials": {
+      "title": "Ce que disent nos clients",
+      "subtitle": "La satisfaction de nos clients est notre priorité"
+    },
+    "cta": {
+      "title": "Prêt à démarrer votre projet ?",
+      "subtitle": "Contactez-nous dès aujourd'hui pour discuter de vos besoins.",
+      "buttonPrimary": "Demander un devis gratuit",
+      "buttonSecondary": "Prendre rendez-vous"
+    }
+  },
+  "about": {
+    "title": "À Propos de Men Africa Company",
+    "mission": {
+      "title": "Notre Mission",
+      "content": "Accompagner les entreprises et les particuliers africains dans leur développement en leur offrant des services de qualité en finance, industrie et commerce."
+    },
+    "vision": {
+      "title": "Notre Vision",
+      "content": "Devenir le partenaire de référence en Afrique de l'Ouest pour les solutions intégrées en finance, industrie et commerce."
+    },
+    "values": {
+      "title": "Nos Valeurs",
+      "excellence": "Excellence",
+      "integrity": "Intégrité",
+      "innovation": "Innovation",
+      "partnership": "Partenariat"
+    },
+    "team": {
+      "title": "Notre Équipe",
+      "subtitle": "Des experts dévoués à votre réussite"
+    }
+  },
+  "services": {
+    "title": "Nos Services",
+    "subtitle": "Des solutions sur mesure pour vos besoins",
+    "finance": {
+      "title": "Finance & Investissement",
+      "subtitle": "Solutions financières adaptées",
+      "services": {
+        "projectFinancing": "Financement de projets",
+        "investment": "Solutions d'investissement",
+        "consulting": "Conseil financier",
+        "credit": "Crédit professionnel"
+      }
+    },
+    "industrie": {
+      "title": "Industrie & Béton",
+      "subtitle": "Matériaux de qualité supérieure",
+      "services": {
+        "concrete": "Béton prêt à l'emploi",
+        "aggregates": "Granulats et agrégats",
+        "construction": "Solutions de construction",
+        "delivery": "Livraison sur chantier"
+      }
+    },
+    "commerce": {
+      "title": "Commerce & Approvisionnement",
+      "subtitle": "Logistique et approvisionnement",
+      "services": {
+        "import": "Import-export",
+        "wholesale": "Vente en gros",
+        "logistics": "Solutions logistiques",
+        "supply": "Approvisionnement régulier"
+      }
+    },
+    "cta": {
+      "title": "Besoin d'un service personnalisé ?",
+      "button": "Contactez-nous"
+    }
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Nous sommes là pour répondre à toutes vos questions",
+    "form": {
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "Email",
+      "phone": "Téléphone",
+      "company": "Entreprise (optionnel)",
+      "subject": "Sujet",
+      "message": "Message",
+      "serviceInterest": "Service qui vous intéresse",
+      "preferredContact": "Mode de contact préféré",
+      "consent": "J'accepte que mes données soient traitées conformément à la politique de confidentialité",
+      "submit": "Envoyer le message",
+      "success": "Votre message a été envoyé avec succès. Nous vous répondrons dans les plus brefs délais.",
+      "error": "Une erreur s'est produite. Veuillez réessayer."
+    },
+    "info": {
+      "address": "Abidjan, Côte d'Ivoire",
+      "phone": "+225 XX XX XX XX XX",
+      "email": "contact@menafrica.com",
+      "hours": "Lun - Ven: 8h00 - 18h00"
+    },
+    "appointment": {
+      "title": "Prendre rendez-vous",
+      "subtitle": "Réservez un créneau pour discuter de votre projet"
+    }
+  },
+  "quote": {
+    "title": "Demander un Devis",
+    "subtitle": "Recevez une estimation personnalisée pour votre projet",
+    "form": {
+      "serviceType": "Type de service",
+      "description": "Description du projet",
+      "budget": "Budget estimé",
+      "deadline": "Délai souhaité",
+      "submit": "Demander mon devis",
+      "success": "Votre demande de devis a été envoyée. Nous vous contacterons sous 48h."
+    }
+  },
+  "simulator": {
+    "title": "Simulateur de Financement",
+    "subtitle": "Calculez vos mensualités en quelques clics",
+    "amount": "Montant du financement",
+    "duration": "Durée (mois)",
+    "rate": "Taux d'intérêt (%)",
+    "calculate": "Calculer",
+    "results": {
+      "monthlyPayment": "Mensualité",
+      "totalPayment": "Total à rembourser",
+      "totalInterest": "Total des intérêts"
+    },
+    "exportPdf": "Exporter en PDF",
+    "requestFinancing": "Demander ce financement"
+  },
+  "configurator": {
+    "title": "Configurateur Béton",
+    "subtitle": "Composez votre devis béton en ligne",
+    "products": "Nos Produits",
+    "quantity": "Quantité",
+    "addToCart": "Ajouter",
+    "cart": {
+      "title": "Votre Panier",
+      "empty": "Votre panier est vide",
+      "subtotal": "Sous-total",
+      "delivery": "Livraison",
+      "total": "Total",
+      "requestQuote": "Demander un devis"
+    }
+  },
+  "blog": {
+    "title": "Blog & Ressources",
+    "subtitle": "Actualités, conseils et guides pour votre réussite",
+    "categories": {
+      "all": "Tous",
+      "finance": "Finance",
+      "industrie": "Industrie",
+      "commerce": "Commerce",
+      "actualites": "Actualités",
+      "conseils": "Conseils"
+    },
+    "readMore": "Lire la suite",
+    "publishedOn": "Publié le",
+    "by": "Par",
+    "relatedPosts": "Articles similaires",
+    "newsletter": {
+      "title": "Restez informé",
+      "subtitle": "Inscrivez-vous à notre newsletter",
+      "email": "Votre email",
+      "subscribe": "S'inscrire",
+      "success": "Merci pour votre inscription !"
+    }
+  },
+  "dashboard": {
+    "welcome": "Bienvenue",
+    "overview": "Vue d'ensemble",
+    "myQuotes": "Mes Devis",
+    "myOrders": "Mes Commandes",
+    "documents": "Mes Documents",
+    "messages": "Messages",
+    "settings": "Paramètres",
+    "profile": "Mon Profil"
+  },
+  "auth": {
+    "login": {
+      "title": "Connexion",
+      "email": "Email",
+      "password": "Mot de passe",
+      "remember": "Se souvenir de moi",
+      "forgot": "Mot de passe oublié ?",
+      "submit": "Se connecter",
+      "noAccount": "Pas encore de compte ?",
+      "register": "Créer un compte"
+    },
+    "register": {
+      "title": "Créer un compte",
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "Email",
+      "phone": "Téléphone",
+      "password": "Mot de passe",
+      "confirmPassword": "Confirmer le mot de passe",
+      "company": "Entreprise (optionnel)",
+      "terms": "J'accepte les conditions d'utilisation",
+      "submit": "Créer mon compte",
+      "hasAccount": "Déjà un compte ?",
+      "login": "Se connecter"
+    },
+    "forgotPassword": {
+      "title": "Mot de passe oublié",
+      "email": "Email",
+      "submit": "Réinitialiser",
+      "backToLogin": "Retour à la connexion"
+    }
+  },
+  "footer": {
+    "description": "Men Africa Company - Votre partenaire de confiance en Finance, Industrie et Commerce en Côte d'Ivoire et en Afrique de l'Ouest.",
+    "quickLinks": "Liens Rapides",
+    "services": "Nos Services",
+    "contact": "Contact",
+    "legal": {
+      "title": "Mentions Légales",
+      "privacy": "Politique de Confidentialité",
+      "terms": "Conditions d'Utilisation",
+      "cookies": "Cookies"
+    },
+    "social": {
+      "title": "Suivez-nous",
+      "facebook": "Facebook",
+      "linkedin": "LinkedIn",
+      "twitter": "Twitter",
+      "instagram": "Instagram"
+    },
+    "copyright": "© {year} Men Africa Company. Tous droits réservés."
+  },
+  "errors": {
+    "notFound": {
+      "title": "Page non trouvée",
+      "message": "La page que vous recherchez n'existe pas ou a été déplacée.",
+      "backHome": "Retour à l'accueil"
+    },
+    "serverError": {
+      "title": "Erreur serveur",
+      "message": "Une erreur inattendue s'est produite. Veuillez réessayer plus tard."
+    },
+    "unauthorized": {
+      "title": "Accès refusé",
+      "message": "Vous n'êtes pas autorisé à accéder à cette page."
+    }
+  },
+  "rgpd": {
+    "cookie": {
+      "title": "Nous utilisons des cookies",
+      "message": "Ce site utilise des cookies pour améliorer votre expérience. En continuant à naviguer, vous acceptez notre utilisation des cookies.",
+      "accept": "Accepter",
+      "decline": "Refuser",
+      "settings": "Paramètres",
+      "essential": "Cookies essentiels",
+      "analytics": "Cookies analytiques",
+      "marketing": "Cookies marketing"
+    },
+    "dataExport": {
+      "title": "Exporter mes données",
+      "description": "Vous pouvez demander l'export de toutes vos données personnelles.",
+      "request": "Demander l'export"
+    },
+    "deleteAccount": {
+      "title": "Supprimer mon compte",
+      "description": "Cette action est irréversible. Toutes vos données seront supprimées.",
+      "confirm": "Confirmer la suppression"
+    }
+  },
+  "dashboard": {
+    "nav": {
+      "overview": "Vue d'ensemble",
+      "orders": "Mes Commandes",
+      "documents": "Mes Documents",
+      "profile": "Mon Profil",
+      "logout": "Déconnexion"
+    },
+    "overview": {
+      "title": "Vue d'ensemble",
+      "stats": {
+        "ongoing": "Commandes en cours",
+        "completed": "Commandes livrées",
+        "spent": "Total dépensé",
+        "documents": "Documents",
+        "thisMonth": "ce mois"
+      },
+      "recentActivity": "Activité récente",
+      "viewAll": "Voir tout",
+      "quickActions": "Actions rapides"
+    },
+    "documents": {
+      "title": "Mes Documents",
+      "downloadAll": "Tout télécharger",
+      "name": "Nom",
+      "type": "Type",
+      "date": "Date",
+      "actions": "Actions",
+      "download": "Télécharger"
+    },
+    "orders": {
+      "title": "Historique des Commandes",
+      "date": "Date",
+      "product": "Produit",
+      "quantity": "Quantité",
+      "total": "Total",
+      "status": "Statut"
+    },
+    "actions": {
+      "newQuote": "Demander un devis",
+      "configureConcrete": "Configurer Béton",
+      "simulateFinancing": "Simuler Financement",
+      "contactSupport": "Contacter Support"
+    }
+  }
+}

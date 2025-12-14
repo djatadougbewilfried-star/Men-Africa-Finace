@@ -1,0 +1,175 @@
+/**
+ * Home Page Styles
+ */
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark, #131E40) 100%);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    opacity: 0.5;
+}
+
+.heroContent {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+}
+
+.heroTitle {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    color: white;
+    margin-bottom: var(--space-6);
+    line-height: 1.1;
+}
+
+.heroSubtitle {
+    font-size: var(--text-xl);
+    opacity: 0.9;
+    margin-bottom: var(--space-8);
+    line-height: 1.6;
+}
+
+.heroButtons {
+    display: flex;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+}
+
+/* Pole Cards */
+.poleCard {
+    text-align: center;
+    padding: var(--space-8);
+}
+
+.poleIcon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto var(--space-6);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.financeIcon {
+    background: rgba(184, 146, 59, 0.1);
+    color: var(--color-accent);
+}
+
+.industrieIcon {
+    background: rgba(27, 43, 90, 0.1);
+    color: var(--color-primary);
+}
+
+.commerceIcon {
+    background: rgba(40, 167, 69, 0.1);
+    color: #28A745;
+}
+
+/* Stats Section */
+.statsSection {
+    padding: var(--space-16) 0;
+}
+
+.statNumber {
+    font-family: var(--font-heading);
+    font-size: var(--text-5xl);
+    font-weight: 700;
+    color: var(--color-accent);
+    margin-bottom: var(--space-2);
+}
+
+.statLabel {
+    font-size: var(--text-lg);
+    opacity: 0.9;
+}
+
+/* Testimonials */
+.testimonialCard {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.testimonialRating {
+    color: var(--color-accent);
+    font-size: var(--text-xl);
+    margin-bottom: var(--space-4);
+}
+
+.testimonialContent {
+    font-size: var(--text-lg);
+    line-height: 1.8;
+    font-style: italic;
+    margin-bottom: var(--space-6);
+}
+
+.testimonialAuthor {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.testimonialAvatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+.testimonialAuthor span {
+    display: block;
+    color: var(--color-medium-gray);
+    font-size: var(--text-sm);
+}
+
+/* CTA Section */
+.ctaSection {
+    padding: var(--space-20) 0;
+    background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-dark, #9A7A2F) 100%);
+}
+
+.ctaSection h2 {
+    margin-bottom: var(--space-4);
+}
+
+.ctaButtons {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .heroButtons {
+        flex-direction: column;
+    }
+
+    .heroButtons .btn {
+        width: 100%;
+    }
+
+    .ctaButtons {
+        flex-direction: column;
+        align-items: center;
+    }
+}
