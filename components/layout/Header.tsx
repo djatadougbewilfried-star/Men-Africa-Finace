@@ -98,6 +98,14 @@ export function Header() {
                         <Link href={pathname} locale="en" className={styles.langLink}>EN</Link>
                     </div>
 
+                    {/* User / Dashboard Link */}
+                    <Link href="/dashboard" className="p-2 text-primary hover:text-accent transition-colors mr-2" aria-label="Espace Client">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                            <circle cx="12" cy="7" r="4" />
+                        </svg>
+                    </Link>
+
                     {/* CTA Button */}
                     <Link href="/contact" className={styles.ctaButton}>
                         {t('contact')}
@@ -145,6 +153,15 @@ export function Header() {
                 <div className={styles.mobileLang}>
                     <Link href={pathname} locale="fr" className={styles.langLink}>Français</Link>
                     <Link href={pathname} locale="en" className={styles.langLink}>English</Link>
+                </div>
+                <div className="p-4 border-t border-gray-100">
+                    <Link href="/dashboard" className="flex items-center gap-2 text-primary font-medium" onClick={() => setIsMobileMenuOpen(false)}>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                            <circle cx="12" cy="7" r="4" />
+                        </svg>
+                        Espace Client
+                    </Link>
                 </div>
             </nav>
             <SearchModal isOpen={isSearchOpen} onClose={() => setIsSearchOpen(false)} />
