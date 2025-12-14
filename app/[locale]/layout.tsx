@@ -3,6 +3,7 @@ import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import { Header, Footer } from '@/components/layout';
+import { CookieBanner } from '@/components/ui';
 
 // Generate static params for all locales
 export function generateStaticParams() {
@@ -87,6 +88,7 @@ export default async function LocaleLayout({
                     <Header />
                     <main className="flex-1">{children}</main>
                     <Footer />
+                    <CookieBanner />
 
                     {/* WhatsApp Floating Button */}
                     {process.env.NEXT_PUBLIC_WHATSAPP_NUMBER && (

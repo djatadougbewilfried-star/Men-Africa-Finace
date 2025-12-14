@@ -47,7 +47,7 @@ export async function POST(request: NextRequest) {
         // TODO: Send confirmation email to user
 
         // Log successful submission
-        console.log(`Contact form submitted: ${submission.id}`);
+
 
         return NextResponse.json({
             success: true,

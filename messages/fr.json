@@ -21,7 +21,13 @@
     "contactUs": "Nous contacter",
     "getQuote": "Demander un devis",
     "learnMore": "En savoir plus",
-    "downloadPdf": "Télécharger PDF"
+    "learnMore": "En savoir plus",
+    "downloadPdf": "Télécharger PDF",
+    "cookies": {
+      "message": "Ce site utilise des cookies pour améliorer votre expérience.",
+      "accept": "Accepter",
+      "decline": "Refuser"
+    }
   },
   "nav": {
     "home": "Accueil",

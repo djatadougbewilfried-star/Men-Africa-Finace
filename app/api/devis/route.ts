@@ -44,7 +44,7 @@ export async function POST(request: NextRequest) {
         // TODO: Send email notification to admin
         // TODO: Send confirmation email to user with reference number
 
-        console.log(`Devis created: ${devis.reference}`);
+
 
         return NextResponse.json({
             success: true,

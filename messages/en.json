@@ -21,7 +21,13 @@
         "contactUs": "Contact us",
         "getQuote": "Get a quote",
         "learnMore": "Learn more",
-        "downloadPdf": "Download PDF"
+        "learnMore": "Learn More",
+        "downloadPdf": "Download PDF",
+        "cookies": {
+            "message": "This site uses cookies to enhance your experience.",
+            "accept": "Accept",
+            "decline": "Decline"
+        }
     },
     "nav": {
         "home": "Home",

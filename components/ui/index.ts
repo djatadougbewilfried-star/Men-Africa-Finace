@@ -48,3 +48,6 @@ export { default as AnimatedCounter } from './AnimatedCounter';
 
 // TestimonialCarousel
 export { default as TestimonialCarousel } from './TestimonialCarousel';
+
+// CookieBanner
+export { default as CookieBanner } from './CookieBanner';

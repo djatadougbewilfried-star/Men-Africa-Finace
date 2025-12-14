@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Men Africa Company
 
-## Getting Started
+Site web institutionnel et espace client pour **Men Africa Company**, spécialisée en Finance, Industrie et Commerce en Afrique de l'Ouest.
 
-First, run the development server:
+## 🛠 Stack Technique
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Framework** : [Next.js 16](https://nextjs.org/) (App Router)
+- **Langage** : [TypeScript](https://www.typescriptlang.org/)
+- **Style** : [Tailwind CSS 4](https://tailwindcss.com/)
+- **Base de données** : PostgreSQL (via [Supabase](https://supabase.com/))
+- **ORM** : [Prisma](https://www.prisma.io/)
+- **Authentification** : Supabase Auth
+- **Internationalisation** : [next-intl](https://next-intl-docs.vercel.app/) (Français/Anglais)
+- **Validation** : Zod + React Hook Form
+
+## 🚀 Installation
+
+### Prérequis
+- Node.js 18+
+- NPM ou Yarn
+
+### Étapes
+
+1.  **Cloner le dépôt**
+    ```bash
+    git clone https://github.com/djatadougbewilfried-star/Men-Africa-Finace.git
+    cd men-africa-company
+    ```
+
+2.  **Installer les dépendances**
+    ```bash
+    npm install
+    ```
+
+3.  **Configurer l'environnement**
+    Copiez le modèle de configuration et remplissez les clés API :
+    ```bash
+    cp env.config.txt .env.local
+    ```
+    *Note : Ne jamais commiter `.env.local` sur Git.*
+
+4.  **Préparer la base de données**
+    ```bash
+    npx prisma generate
+    # Si vous avez une DB connectée :
+    # npx prisma db push
+    ```
+
+5.  **Lancer le serveur de développement**
+    ```bash
+    npm run dev
+    ```
+    Ouvrez [http://localhost:3000](http://localhost:3000) dans votre navigateur.
+
+## 🗂 Structure du Projet
+
+```
+men-africa-company/
+├── app/                  # Pages et Route Handlers (Next.js App Router)
+│   ├── [locale]/         # Routes internationalisées
+│   └── api/              # API Routes (Backend)
+├── components/           # Composants React
+│   ├── ui/               # Composants de base (Button, Card, Input...)
+│   ├── layout/           # Header, Footer, Sidebar
+│   └── features/         # Composants métiers (Calculateur, Formulaires...)
+├── lib/                  # Utilitaires et configurations
+│   ├── prisma.ts         # Client Prisma
+│   └── supabase/         # Client Supabase
+├── messages/             # Fichiers de traduction (fr.json, en.json)
+├── prisma/               # Schéma de base de données
+└── public/               # Assets statiques (Images, Icons)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚢 Déploiement
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Le projet est optimisé pour un déploiement sur **Vercel**.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1.  Importez le dépôt Git sur Vercel.
+2.  Ajoutez les variables d'environnement (copiez le contenu de `.env.local`).
+3.  Lancez le déploiement.
 
-## Learn More
+## 🔒 Sécurité & Conformité
 
-To learn more about Next.js, take a look at the following resources:
+- **Headers** : Configuration stricte (HSTS, CSP, X-Frame) dans `next.config.ts`.
+- **Base de données** : Utilisez le script `lib/supabase/rls_policies.sql` pour activer la sécurité (RLS) sur Supabase.
+- **RGPD** : Bannière de consentement cookies et page de confidentialité incluses.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📄 Licence
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+© 2025 Men Africa Company. Tous droits réservés.
