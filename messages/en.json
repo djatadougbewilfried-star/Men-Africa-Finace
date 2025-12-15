@@ -21,7 +21,6 @@
         "contactUs": "Contact us",
         "getQuote": "Get a quote",
         "learnMore": "Learn more",
-        "learnMore": "Learn More",
         "downloadPdf": "Download PDF",
         "cookies": {
             "message": "This site uses cookies to enhance your experience.",
@@ -247,98 +246,7 @@
         "documents": "My Documents",
         "messages": "Messages",
         "settings": "Settings",
-        "profile": "My Profile"
-    },
-    "auth": {
-        "login": {
-            "title": "Login",
-            "email": "Email",
-            "password": "Password",
-            "remember": "Remember me",
-            "forgot": "Forgot password?",
-            "submit": "Sign in",
-            "noAccount": "Don't have an account?",
-            "register": "Create an account"
-        },
-        "register": {
-            "title": "Create an account",
-            "firstName": "First Name",
-            "lastName": "Last Name",
-            "email": "Email",
-            "phone": "Phone",
-            "password": "Password",
-            "confirmPassword": "Confirm password",
-            "company": "Company (optional)",
-            "terms": "I accept the terms of use",
-            "submit": "Create my account",
-            "hasAccount": "Already have an account?",
-            "login": "Sign in"
-        },
-        "forgotPassword": {
-            "title": "Forgot password",
-            "email": "Email",
-            "submit": "Reset",
-            "backToLogin": "Back to login"
-        }
-    },
-    "footer": {
-        "description": "Men Africa Company - Your trusted partner in Finance, Industry and Trade in Côte d'Ivoire and West Africa.",
-        "quickLinks": "Quick Links",
-        "services": "Our Services",
-        "contact": "Contact",
-        "legal": {
-            "title": "Legal",
-            "privacy": "Privacy Policy",
-            "terms": "Terms of Use",
-            "cookies": "Cookies"
-        },
-        "social": {
-            "title": "Follow us",
-            "facebook": "Facebook",
-            "linkedin": "LinkedIn",
-            "twitter": "Twitter",
-            "instagram": "Instagram"
-        },
-        "copyright": "© {year} Men Africa Company. All rights reserved."
-    },
-    "errors": {
-        "notFound": {
-            "title": "Page not found",
-            "message": "The page you are looking for does not exist or has been moved.",
-            "backHome": "Back to home"
-        },
-        "serverError": {
-            "title": "Server error",
-            "message": "An unexpected error occurred. Please try again later."
-        },
-        "unauthorized": {
-            "title": "Access denied",
-            "message": "You are not authorized to access this page."
-        }
-    },
-    "rgpd": {
-        "cookie": {
-            "title": "We use cookies",
-            "message": "This site uses cookies to improve your experience. By continuing to browse, you accept our use of cookies.",
-            "accept": "Accept",
-            "decline": "Decline",
-            "settings": "Settings",
-            "essential": "Essential cookies",
-            "analytics": "Analytics cookies",
-            "marketing": "Marketing cookies"
-        },
-        "dataExport": {
-            "title": "Export my data",
-            "description": "You can request the export of all your personal data.",
-            "request": "Request export"
-        },
-        "deleteAccount": {
-            "title": "Delete my account",
-            "description": "This action is irreversible. All your data will be deleted.",
-            "confirm": "Confirm deletion"
-        }
-    },
-    "dashboard": {
+        "profile": "My Profile",
         "nav": {
             "overview": "Overview",
             "orders": "My Orders",
@@ -346,7 +254,7 @@
             "profile": "My Profile",
             "logout": "Logout"
         },
-        "overview": {
+        "overviewSection": {
             "title": "Overview",
             "stats": {
                 "ongoing": "Ongoing Orders",
@@ -359,7 +267,7 @@
             "viewAll": "View All",
             "quickActions": "Quick Actions"
         },
-        "documents": {
+        "documentsSection": {
             "title": "My Documents",
             "downloadAll": "Download All",
             "name": "Name",
@@ -368,7 +276,7 @@
             "actions": "Actions",
             "download": "Download"
         },
-        "orders": {
+        "ordersSection": {
             "title": "Order History",
             "date": "Date",
             "product": "Product",

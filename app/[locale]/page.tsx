@@ -2,6 +2,7 @@ import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { Button, Card, CardBody, AnimatedCounter, TestimonialCarousel } from '@/components/ui';
+import HeroCarousel from '@/components/features/HeroCarousel';
 import styles from './page.module.css';
 
 export default async function HomePage({
@@ -21,33 +22,10 @@ function HomeContent() {
     return (
         <>
             {/* Hero Section */}
-            <section className={styles.hero}>
-                <div className="container">
-                    <div className={styles.heroContent}>
-                        <h1 className={`${styles.heroTitle} animate-fade-in-up`}>
-                            {t('home.hero.title')}
-                        </h1>
-                        <p className={`${styles.heroSubtitle} animate-fade-in-up delay-100`}>
-                            {t('home.hero.subtitle')}
-                        </p>
-                        <div className={`${styles.heroButtons} animate-fade-in-up delay-200`}>
-                            <Link href="/services">
-                                <Button variant="primary" size="lg">
-                                    {t('home.hero.cta')}
-                                </Button>
-                            </Link>
-                            <Link href="/contact">
-                                <Button variant="outline" size="lg" className="text-white border-white hover:bg-white hover:text-primary">
-                                    {t('home.hero.ctaSecondary')}
-                                </Button>
-                            </Link>
-                        </div>
-                    </div>
-                </div>
-            </section>
+            <HeroCarousel />
 
             {/* 3 Poles Section */}
-            <section className="section bg-light py-20">
+            <section className="section bg-light py-24 md:py-32">
                 <div className="container mx-auto px-4">
                     <div className="text-center mb-12">
                         <h2 className="text-3xl font-bold mb-4 text-primary">{t('home.poles.title')}</h2>
@@ -56,7 +34,7 @@ function HomeContent() {
 
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                         {/* Finance Pole */}
-                        <Card variant="elevated" className={styles.poleCard}>
+                        <Card variant="elevated" className={`${styles.poleCard} transition-all duration-300 hover:-translate-y-2 hover:shadow-xl`}>
                             <CardBody className="text-center p-8">
                                 <div className={`${styles.poleIcon} ${styles.financeIcon}`}>
                                     <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -74,7 +52,7 @@ function HomeContent() {
                         </Card>
 
                         {/* Industrie Pole */}
-                        <Card variant="elevated" className={styles.poleCard}>
+                        <Card variant="elevated" className={`${styles.poleCard} transition-all duration-300 hover:-translate-y-2 hover:shadow-xl`}>
                             <CardBody className="text-center p-8">
                                 <div className={`${styles.poleIcon} ${styles.industrieIcon}`}>
                                     <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -92,7 +70,7 @@ function HomeContent() {
                         </Card>
 
                         {/* Commerce Pole */}
-                        <Card variant="elevated" className={styles.poleCard}>
+                        <Card variant="elevated" className={`${styles.poleCard} transition-all duration-300 hover:-translate-y-2 hover:shadow-xl`}>
                             <CardBody className="text-center p-8">
                                 <div className={`${styles.poleIcon} ${styles.commerceIcon}`}>
                                     <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">

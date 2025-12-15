@@ -6,6 +6,7 @@
  */
 
 import { useState } from 'react';
+import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { Link, usePathname } from '@/i18n/navigation';
 import { cn } from '@/lib/utils';
@@ -40,9 +41,17 @@ export function Header() {
         <header className={styles.header}>
             <div className={styles.container}>
                 {/* Logo */}
-                <Link href="/" className={styles.logo}>
-                    <span className={styles.logoText}>Men Africa</span>
-                    <span className={styles.logoAccent}>Company</span>
+                {/* Logo */}
+                <Link href="/" className="flex items-center shrink-0">
+                    <div className="relative w-[180px] h-[60px]">
+                        <Image
+                            src="/logo.jpg"
+                            alt="Men Africa Company"
+                            fill
+                            className="object-contain"
+                            priority
+                        />
+                    </div>
                 </Link>
 
                 {/* Desktop Navigation */}

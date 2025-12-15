@@ -21,7 +21,6 @@
     "contactUs": "Nous contacter",
     "getQuote": "Demander un devis",
     "learnMore": "En savoir plus",
-    "learnMore": "En savoir plus",
     "downloadPdf": "Télécharger PDF",
     "cookies": {
       "message": "Ce site utilise des cookies pour améliorer votre expérience.",
@@ -164,9 +163,9 @@
       "error": "Une erreur s'est produite. Veuillez réessayer."
     },
     "info": {
-      "address": "Abidjan, Côte d'Ivoire",
-      "phone": "+225 XX XX XX XX XX",
-      "email": "contact@menafrica.com",
+      "address": "Cocody, quartier Riviera Palmeraie - 21 BP 1831 Abidjan 21",
+      "phone": "(+225) 27 24 33 64 04 / 07 57 74 05 96 / 07 02 02 01 45",
+      "email": "contact@men-africa.com",
       "hours": "Lun - Ven: 8h00 - 18h00"
     },
     "appointment": {
@@ -247,98 +246,7 @@
     "documents": "Mes Documents",
     "messages": "Messages",
     "settings": "Paramètres",
-    "profile": "Mon Profil"
-  },
-  "auth": {
-    "login": {
-      "title": "Connexion",
-      "email": "Email",
-      "password": "Mot de passe",
-      "remember": "Se souvenir de moi",
-      "forgot": "Mot de passe oublié ?",
-      "submit": "Se connecter",
-      "noAccount": "Pas encore de compte ?",
-      "register": "Créer un compte"
-    },
-    "register": {
-      "title": "Créer un compte",
-      "firstName": "Prénom",
-      "lastName": "Nom",
-      "email": "Email",
-      "phone": "Téléphone",
-      "password": "Mot de passe",
-      "confirmPassword": "Confirmer le mot de passe",
-      "company": "Entreprise (optionnel)",
-      "terms": "J'accepte les conditions d'utilisation",
-      "submit": "Créer mon compte",
-      "hasAccount": "Déjà un compte ?",
-      "login": "Se connecter"
-    },
-    "forgotPassword": {
-      "title": "Mot de passe oublié",
-      "email": "Email",
-      "submit": "Réinitialiser",
-      "backToLogin": "Retour à la connexion"
-    }
-  },
-  "footer": {
-    "description": "Men Africa Company - Votre partenaire de confiance en Finance, Industrie et Commerce en Côte d'Ivoire et en Afrique de l'Ouest.",
-    "quickLinks": "Liens Rapides",
-    "services": "Nos Services",
-    "contact": "Contact",
-    "legal": {
-      "title": "Mentions Légales",
-      "privacy": "Politique de Confidentialité",
-      "terms": "Conditions d'Utilisation",
-      "cookies": "Cookies"
-    },
-    "social": {
-      "title": "Suivez-nous",
-      "facebook": "Facebook",
-      "linkedin": "LinkedIn",
-      "twitter": "Twitter",
-      "instagram": "Instagram"
-    },
-    "copyright": "© {year} Men Africa Company. Tous droits réservés."
-  },
-  "errors": {
-    "notFound": {
-      "title": "Page non trouvée",
-      "message": "La page que vous recherchez n'existe pas ou a été déplacée.",
-      "backHome": "Retour à l'accueil"
-    },
-    "serverError": {
-      "title": "Erreur serveur",
-      "message": "Une erreur inattendue s'est produite. Veuillez réessayer plus tard."
-    },
-    "unauthorized": {
-      "title": "Accès refusé",
-      "message": "Vous n'êtes pas autorisé à accéder à cette page."
-    }
-  },
-  "rgpd": {
-    "cookie": {
-      "title": "Nous utilisons des cookies",
-      "message": "Ce site utilise des cookies pour améliorer votre expérience. En continuant à naviguer, vous acceptez notre utilisation des cookies.",
-      "accept": "Accepter",
-      "decline": "Refuser",
-      "settings": "Paramètres",
-      "essential": "Cookies essentiels",
-      "analytics": "Cookies analytiques",
-      "marketing": "Cookies marketing"
-    },
-    "dataExport": {
-      "title": "Exporter mes données",
-      "description": "Vous pouvez demander l'export de toutes vos données personnelles.",
-      "request": "Demander l'export"
-    },
-    "deleteAccount": {
-      "title": "Supprimer mon compte",
-      "description": "Cette action est irréversible. Toutes vos données seront supprimées.",
-      "confirm": "Confirmer la suppression"
-    }
-  },
-  "dashboard": {
+    "profile": "Mon Profil",
     "nav": {
       "overview": "Vue d'ensemble",
       "orders": "Mes Commandes",
@@ -346,7 +254,7 @@
       "profile": "Mon Profil",
       "logout": "Déconnexion"
     },
-    "overview": {
+    "overviewSection": {
       "title": "Vue d'ensemble",
       "stats": {
         "ongoing": "Commandes en cours",
@@ -359,7 +267,7 @@
       "viewAll": "Voir tout",
       "quickActions": "Actions rapides"
     },
-    "documents": {
+    "documentsSection": {
       "title": "Mes Documents",
       "downloadAll": "Tout télécharger",
       "name": "Nom",
@@ -368,7 +276,7 @@
       "actions": "Actions",
       "download": "Télécharger"
     },
-    "orders": {
+    "ordersSection": {
       "title": "Historique des Commandes",
       "date": "Date",
       "product": "Produit",

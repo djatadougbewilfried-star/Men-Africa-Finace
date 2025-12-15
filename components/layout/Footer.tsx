@@ -4,6 +4,7 @@
  */
 
 import { useTranslations } from 'next-intl';
+import Image from 'next/image';
 import { Link } from '@/i18n/navigation';
 import styles from './Footer.module.css';
 
@@ -18,9 +19,14 @@ export function Footer() {
                 <div className={styles.grid}>
                     {/* Company Info */}
                     <div className={styles.column}>
-                        <div className={styles.logo}>
-                            <span className={styles.logoText}>Men Africa</span>
-                            <span className={styles.logoAccent}>Company</span>
+                        {/* Logo */}
+                        <div className="relative w-[150px] h-[50px] mb-4">
+                            <Image
+                                src="/logo.jpg"
+                                alt="Men Africa Company"
+                                fill
+                                className="object-contain"
+                            />
                         </div>
                         <p className={styles.description}>{t('footer.description')}</p>
                         {/* Social Links */}
